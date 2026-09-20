@@ -99,11 +99,12 @@ export function normalizeShortcut(value: unknown): Shortcut | undefined {
 
   const canonicalBase = BASE_KEYS.get(base);
   if (!canonicalBase) return undefined;
-  return (
+  const shortcut = (
     modifiers.length > 0
       ? `${modifiers.join("+")}+${canonicalBase}`
       : canonicalBase
   ) as Shortcut;
+  return shortcut === "ctrl+b" ? undefined : shortcut;
 }
 
 export function formatShortcut(shortcut: Shortcut): string {

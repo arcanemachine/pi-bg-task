@@ -25,6 +25,7 @@ void describe("shortcut configuration", () => {
       "ctrl+ctrl+b",
       "meta+b",
       "ctrl+unknown",
+      "ctrl+b",
       "ctrl+",
       42,
       ["ctrl+b"],

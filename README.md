@@ -54,7 +54,7 @@ Configure it in Pi's global settings file at `~/.pi/agent/settings.json`:
 
 Use a shortcut string from Pi's documented `modifier+key` format. Supported modifiers are `ctrl`, `shift`, `alt`, and `super`; they can be combined. Restart Pi or run `/reload` after changing the setting. Invalid values produce a warning and fall back to `ctrl+alt+b`.
 
-The setting is intentionally global. Keyboard behavior depends on the user's terminal rather than on a project, so project-local settings do not override it.
+The setting is intentionally global. Keyboard behavior depends on the user's terminal rather than on a project, so project-local settings do not override it. `ctrl+b` is reserved by Pi for cursor-left and is rejected by this extension.
 
 ### Why not default to Ctrl+Shift+B?
 
